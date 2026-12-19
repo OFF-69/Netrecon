@@ -1,0 +1,6 @@
+IP,Hostname,Port,Protocol,Service,Product,Version,OS,Risk Level,Description,Recommendation
+127.0.0.1,localhost,23,tcp,tcpwrapped,,,Linux 2.6.32,CRITICAL,Telnet (port 23) is exposed.,Disable Telnet immediately; replace with SSH.
+127.0.0.1,localhost,21,tcp,ftp,ProFTPD,1.3.5,Linux 2.6.32,HIGH,ProFTPD up to 1.3.5 may allow unauthenticated file copy via mod_copy (CVE-2015-3306) if that module is enabled.  Banner: 220 ProFTPD 1.3.5 Server ready.,Upgrade ProFTPD to a current release or disable mod_copy.
+127.0.0.1,localhost,25,tcp,smtp,Postfix smtpd,,Linux 2.6.32,MEDIUM,SMTP (port 25) is exposed. Detected version: Postfix smtpd. Banner: 220 mail.test ESMTP Postfix.,Restrict SMTP relay; enable TLS; disable open relay.
+127.0.0.1,localhost,8080,tcp,http,SimpleHTTPServer,0.6,Linux 2.6.32,MEDIUM,HTTP-Alt (port 8080) is exposed. Detected version: SimpleHTTPServer 0.6. Banner: HTTP/1.0 200 OK | Server: SimpleHTTP/0.6 Python/3.12.3.,Check for dev services exposed; enforce HTTPS.
+127.0.0.1,localhost,22,tcp,ssh,OpenSSH,8.9p1 Ubuntu 3ubuntu0.6,Linux 2.6.32,INFO,SSH (port 22) is exposed. Detected version: OpenSSH 8.9p1 Ubuntu 3ubuntu0.6. Banner: SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6.,Verify SSH version is current; disable root login; use key-based auth.
