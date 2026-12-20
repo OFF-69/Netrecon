@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# NetRecon runtime output (never commit real scan results)
+logs/*
+!logs/.gitkeep
+reports/netrecon_*
+scans/
+
+# Secrets / editor / OS
+.env
+*.key
+.vscode/
+.idea/
+.DS_Store
